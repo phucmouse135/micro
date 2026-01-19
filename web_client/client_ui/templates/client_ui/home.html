@@ -1,0 +1,10 @@
+<h1>Danh sách Sách (Lấy từ Microservice Port 8002)</h1>
+<div class="row">
+    {% for book in books %}
+    <div class="card">
+        <h3>{{ book.title }}</h3>
+        <p>Giá: {{ book.price }}</p>
+        <a href="{% url 'add_to_cart_action' book.id %}">Mua ngay</a>
+    </div>
+    {% endfor %}
+</div>
